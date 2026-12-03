@@ -131,6 +131,11 @@
    }
   ],
   "conditions": {
+   "wind_trend": "steady",
+   "wind_now": "E 14 kt, gusts 20 kt",
+   "outlook": "Winds are forecast to stay fairly steady, around 13 knots most days. The first lighter day (12 knots or less) looks like Mon.",
+   "rough_now": false,
+   "calm_ahead": true,
    "seas_near": "2-3 ft over the week (today up to 3 ft)",
    "seas_off": "2-4 ft over the week (today up to 4 ft)",
    "water": "79-82\u00b0F",
@@ -139,10 +144,60 @@
    "moon": "Waning Crescent, 24% lit",
    "tides": "Moderate tides this week (between quarter moons). Plan around moving water rather than slack tide."
   },
-  "wind_days": []
+  "wind_days": [
+   {
+    "date": "2026-12-03",
+    "day": "Thu",
+    "wind_kt": 14,
+    "gust_kt": 20,
+    "dir": "E"
+   },
+   {
+    "date": "2026-12-04",
+    "day": "Fri",
+    "wind_kt": 14,
+    "gust_kt": 21,
+    "dir": "E"
+   },
+   {
+    "date": "2026-12-05",
+    "day": "Sat",
+    "wind_kt": 13,
+    "gust_kt": 17,
+    "dir": "E"
+   },
+   {
+    "date": "2026-12-06",
+    "day": "Sun",
+    "wind_kt": 13,
+    "gust_kt": 16,
+    "dir": "E"
+   },
+   {
+    "date": "2026-12-07",
+    "day": "Mon",
+    "wind_kt": 12,
+    "gust_kt": 16,
+    "dir": "E"
+   },
+   {
+    "date": "2026-12-08",
+    "day": "Tue",
+    "wind_kt": 13,
+    "gust_kt": 14,
+    "dir": "E"
+   },
+   {
+    "date": "2026-12-09",
+    "day": "Wed",
+    "wind_kt": 14,
+    "gust_kt": 15,
+    "dir": "E"
+   }
+  ]
  },
- "generated": "2026-12-03T15:28-05:00",
- "generated_label": "Thursday, December 3, 2026 at 3:28 PM ET",
+ "generated": "2026-12-03T15:30-05:00",
+ "generated_label": "Thursday, December 3, 2026 at 3:30 PM ET",
  "location": "The Palms of Islamorada, MM 79.9 oceanside",
  "stations": {
   "tide_ocean": "8723814",
@@ -692,10 +747,8 @@
  ],
  "water_temp": {
   "f": 81.5,
-  "time": "Dec 3, 3:18 PM",
+  "time": "Dec 3, 3:24 PM",
   "station": "Vaca Key, Florida Bay (8723970)"
  },
- "errors": [
-  "open-meteo: <urlopen error _ssl.c:994: The handshake operation timed out>"
- ]
+ "errors": []
 }
