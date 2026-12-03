@@ -1,13 +1,14 @@
 name: Fishing report
-# Every two days at midnight Eastern. GitHub cron is UTC only, so this fires at
-# 04:00 UTC (midnight EDT) and 05:00 UTC (midnight EST) every day; the gate step
-# only continues when it is the 00:xx hour in America/New_York on an even-numbered
-# day (by day count since 0001-01-01), which gives a steady every-other-day cadence
-# with no DST drift. Manual runs (workflow_dispatch) always build.
+# Refresh about every two days. GitHub cron is UTC only, and scheduled runs are
+# often delayed by hours, so a midnight-ET hour check would skip the update.
+# This workflow fires a few times a day and only builds when data/fishing.json
+# is missing or older than ~40 hours. Manual runs (workflow_dispatch) always build.
 on:
   schedule:
-    - cron: '0 4 * * *'
-    - cron: '0 5 * * *'
+    - cron: '0 4 * * *'   # 11 PM / midnight ET, depending on DST
+    - cron: '0 5 * * *'   # midnight / 1 AM ET
+    - cron: '0 15 * * *'  # 10 AM EST / 11 AM EDT — after typical GitHub delay
+    - cron: '0 21 * * *'  # 4 PM EST / 5 PM EDT — afternoon fallback
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,16 +17,48 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Gate (midnight ET, every 2 days)
+      - uses: actions/checkout@v4
+      - name: Gate (stale data, or manual run)
         id: gate
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "go=1" >> $GITHUB_OUTPUT; exit 0; fi
-          H=$(TZ=America/New_York date +%H)
-          N=$(python3 -c "import datetime,zoneinfo;print(datetime.datetime.now(zoneinfo.ZoneInfo('America/New_York')).date().toordinal()%2)")
-          echo "ET hour=$H parity=$N"
-          if [ "$H" = "00" ] && [ "$N" = "0" ]; then echo "go=1" >> $GITHUB_OUTPUT; else echo "go=0" >> $GITHUB_OUTPUT; fi
-      - uses: actions/checkout@v4
-        if: steps.gate.outputs.go == '1'
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "go=1" >> "$GITHUB_OUTPUT"
+            echo "Manual run: always build"
+            exit 0
+          fi
+          python3 - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+
+          et = ZoneInfo("America/New_York")
+          now = dt.datetime.now(et)
+          max_age = dt.timedelta(hours=40)
+          path = Path("data/fishing.json")
+
+          def decide(go, reason):
+              print(reason)
+              with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+                  fh.write(f"go={go}\n")
+
+          if not path.exists():
+              decide(1, "No data/fishing.json: build")
+              raise SystemExit(0)
+          try:
+              raw = json.loads(path.read_text()).get("generated") or ""
+              generated = dt.datetime.fromisoformat(raw)
+              if generated.tzinfo is None:
+                  generated = generated.replace(tzinfo=et)
+              age = now - generated.astimezone(et)
+              if age >= max_age:
+                  decide(1, f"Data age {age} >= 40h (generated {generated.isoformat()}): build")
+              else:
+                  decide(0, f"Data age {age} < 40h (generated {generated.isoformat()}): skip")
+          except Exception as exc:
+              decide(1, f"Could not read generated timestamp ({exc}): build")
+          PY
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.go == '1'
         with: { python-version: '3.12' }
