@@ -7,7 +7,7 @@ Stdlib only. Free, keyless public sources:
   - NWS marine zone forecasts GMZ042 (Hawk Channel Ocean Reef to Craig Key) and GMZ052 (Straits, out 20 NM)
 Sun, moon and solunar times are computed here (low-precision astronomy, estimates).
 """
-import json, math, os, sys, urllib.request, datetime as dt
+import json, math, os, sys, time, urllib.request, datetime as dt
 from zoneinfo import ZoneInfo
 
 ET = ZoneInfo("America/New_York")
@@ -18,10 +18,18 @@ TIDE_OCEAN, TIDE_BAY, WTEMP = "8723814", "8723808", "8723970"
 ZONES = [("GMZ042", "Hawk Channel, Ocean Reef to Craig Key (out to the reef)"),
          ("GMZ052", "Straits of Florida, Ocean Reef to Craig Key (out 20 NM)")]
 
-def get(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return json.loads(r.read().decode())
+def get(url, attempts=3):
+    last = None
+    for i in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.loads(r.read().decode())
+        except Exception as e:
+            last = e
+            if i < attempts - 1:
+                time.sleep(3 * (i + 1))
+    raise last
 
 # ---------- astronomy (low precision) ----------
 def jd(t):  # t aware datetime
