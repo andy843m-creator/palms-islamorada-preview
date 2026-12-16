@@ -1,0 +1,7 @@
+{
+  "_comment": "Great Catches upload settings. Paste the Cloudinary cloud name into cloud_name (Cloudinary Console > Dashboard, top left, 'Cloud name'). Leave cloud_name empty to keep uploads closed ('Uploads open soon'). The gallery refresh uses the same cloud_name unless the repo variable CATCHES_SOURCE_URL is set.",
+  "provider": "cloudinary",
+  "cloud_name": "",
+  "upload_preset": "palms_great_catches",
+  "tag": "palms-great-catches"
+}

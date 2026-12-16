@@ -10,6 +10,7 @@
 <nav id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="owners.html">Owners</a></li><li><a href="guests.html">Guests</a></li><li><a href="todo.html">Things to Do</a></li><li><a href="history.html">History</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="fishing.html" aria-current="page">Fishing</a></li><li><a href="vendors.html">Vendors</a></li><li><a href="community.html">Community</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></header>
 <div class="hero small" style="--hero:url('images/web/mahi-basket.jpg');--hero-pos:center 48%"><div class="hero-card"><p class="fr-eyebrow">from The Palms</p><h1>Islamorada Fishing Outlook</h1><p>This week's outlook and 7-day tides, Mile Marker 79.9</p></div><svg class="deco-divider" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V27H514V22H538V17H562V12H582V8H618V12H638V17H662V22H686V27H1200V40Z" fill="#FAF7F0"/><path d="M0 26.5H514M686 26.5H1200" stroke="#C9B28B" stroke-width="1.5" fill="none"/><path d="M514 26.5V21.5H538V16.5H562V11.5H582V7.5H618V11.5H638V16.5H662V21.5H686V26.5" stroke="#C9B28B" stroke-width="1.5" fill="none"/></svg></div>
 <main id="main">
+<div class="wrap gc-banner-wrap"><p class="gc-banner" id="gc-banner" hidden></p></div>
 <section class="fr-top"><div class="wrap">
 <h2 class="fr-title">This Week on the Water</h2>
 <p class="fr-areas">Key West &middot; Lower Keys &middot; Marathon &middot; <strong>Islamorada</strong> &middot; Key Largo</p>
@@ -26,13 +27,33 @@
 <div id="days" class="fr-days"></div>
 </div></section>
 <section id="great-catches" class="gc"><div class="wrap">
+<!-- GREAT CATCHES CONFIG: paste the Cloudinary cloud name into "cloud_name" in data/catches-config.json. Until then the upload button stays disabled ("Uploads open soon"). -->
 <p class="fr-eyebrow">From our community</p>
 <h2>Great Catches</h2>
-<p class="gc-intro">Landed something you're proud of? Owners and guests of The Palms are invited to share their catch photos here, from the dock, the flats, the reef or offshore. We'll feature them in this gallery.</p>
-<p><span class="btn gc-btn" role="button" aria-disabled="true">Share your catch (coming soon)</span></p>
-<p class="small">Photo sharing isn't open yet. The tiles below are examples of the layout only, not real catches.</p>
-<div class="gc-grid"><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🎣</div><p>Example tile: your catch photo goes here</p></div><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🐟</div><p>Example tile: your catch photo goes here</p></div><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🐠</div><p>Example tile: your catch photo goes here</p></div><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🌴</div><p>Example tile: your catch photo goes here</p></div><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🚤</div><p>Example tile: your catch photo goes here</p></div><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🌅</div><p>Example tile: your catch photo goes here</p></div></div>
+<p class="gc-intro">Landed something you're proud of? Owners and guests of The Palms are invited to share their catch photos here, from the dock, the flats, the reef or offshore.</p>
+<p class="gc-actions"><a class="btn gc-share" id="gc-share" href="#gc-upload">Share your catch</a></p>
+<p class="small" id="gc-status">The tiles below are examples of the layout only, not real catches.</p>
+<div class="gc-grid" id="gc-grid"><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🎣</div><p>Example tile: your catch photo goes here</p></div><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🐟</div><p>Example tile: your catch photo goes here</p></div><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🐠</div><p>Example tile: your catch photo goes here</p></div><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🌴</div><p>Example tile: your catch photo goes here</p></div><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🚤</div><p>Example tile: your catch photo goes here</p></div><div class="gc-tile"><span class="gc-ex">Example</span><div class="gc-ph" aria-hidden="true">🌅</div><p>Example tile: your catch photo goes here</p></div></div>
+
+<div class="gc-upload" id="gc-upload">
+<h3>Share your catch</h3>
+<p>Add your photo and a few details. No account or sign-in is needed. New photos are added to the gallery automatically when the page refreshes, about every two days.</p>
+<form id="gc-form" novalidate>
+<div class="gc-fields">
+<div class="gc-field"><label for="gc-name">Your first name <span class="gc-opt">(optional)</span></label><input id="gc-name" name="angler" type="text" maxlength="40" autocomplete="given-name" placeholder="Leave blank to show &quot;Anonymous&quot;"><p class="gc-help">Only your first name is shown.</p></div>
+<div class="gc-field"><label for="gc-species">What did you catch?</label><input id="gc-species" name="species" type="text" maxlength="60" placeholder="For example: mahi-mahi, snook, tarpon"></div>
+<div class="gc-field"><label for="gc-date">Date of the catch</label><input id="gc-date" name="catch_date" type="date"></div>
+<div class="gc-field gc-wide"><label for="gc-caption">Caption <span class="gc-opt">(optional)</span></label><input id="gc-caption" name="caption" type="text" maxlength="200" placeholder="A few words about the catch"></div>
+<div class="gc-field gc-wide"><label for="gc-photo">Your photo</label><input id="gc-photo" name="photo" type="file" accept="image/*,.heic,.heif" required aria-describedby="gc-photo-help"><p class="gc-help" id="gc-photo-help">Choose a photo from your phone or computer. JPG, PNG or iPhone (HEIC) photos are fine.</p><div class="gc-preview" id="gc-preview" hidden><img id="gc-preview-img" alt="Preview of the photo you chose"></div></div>
+<div class="gc-field gc-wide gc-check"><input id="gc-ok" name="consent" type="checkbox" required><label for="gc-ok">I took this photo and it's OK to share it on the Palms site.</label></div>
+</div>
+<p class="gc-submit-row"><button type="submit" class="btn gc-submit" id="gc-submit" disabled aria-disabled="true">Uploads open soon</button></p>
+<p class="gc-msg" id="gc-msg" role="status" aria-live="polite"></p>
+<p class="small">Please share only fishing photos, and avoid showing house numbers, license plates or children. Anything unsuitable is removed afterwards by the community manager.</p>
+</form>
+</div>
 </div></section>
+<div id="gc-lightbox" role="dialog" aria-modal="true" aria-label="Catch photo viewer" hidden><button type="button" class="gc-lb-close" id="gc-lb-close" aria-label="Close photo">Close &times;</button><img alt=""><p></p></div>
 <section><div class="wrap"><h2>Marine forecast</h2><p class="small">From the National Weather Service, Key West office.</p><div id="marine"></div></div></section>
 
 <section class="alt"><div class="wrap"><h2>Rules and resources</h2><ul class="checks">

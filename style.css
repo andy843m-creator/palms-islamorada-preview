@@ -235,3 +235,46 @@ p.jump a{display:inline-block;padding:6px 2px}
 .gc-ex{position:absolute;top:10px;left:10px;background:var(--ink);color:var(--cream);font-family:var(--serif);text-transform:uppercase;letter-spacing:.08em;font-size:.9rem;padding:3px 10px}
 @media(max-width:640px){.gc-grid{grid-template-columns:1fr 1fr}}
 .gc .wrap>p{margin-left:auto;margin-right:auto}.gc h2+*{}
+
+/* Great Catches: new-photos banner, gallery, upload form, lightbox */
+.gc-banner-wrap{padding-top:18px}
+.gc-banner{background:#FFF6DF;border:1px solid #C9B28B;border-left:6px solid #F2B134;color:var(--ink);padding:14px 18px;border-radius:3px;margin:0;font-size:1.25rem}
+.gc-banner a{font-weight:700}
+.gc-share{background:var(--ink);color:var(--cream)}
+.gc-grid.gc-live{gap:22px}
+.gc-card{margin:0;background:#fff;border:1px solid var(--tan);border-radius:3px;overflow:hidden;text-align:left;box-shadow:0 2px 8px rgba(35,60,96,.08)}
+.gc-open{display:block;width:100%;padding:0;border:0;background:#e9e4d8;cursor:zoom-in;aspect-ratio:4/3}
+.gc-open img{display:block;width:100%;height:100%;object-fit:cover}
+.gc-card figcaption{padding:12px 14px 14px;display:flex;flex-direction:column;gap:2px}
+.gc-card figcaption strong{font-family:var(--serif);text-transform:uppercase;letter-spacing:.05em;font-size:1.35rem;color:var(--ink)}
+.gc-card figcaption span{font-size:1.05rem;color:#3d4d55}
+.gc-card figcaption em{font-style:normal;font-size:1.05rem;margin-top:4px}
+.gc-upload{max-width:820px;margin:40px auto 0;background:#fff;border:1px solid var(--tan);border-top:5px solid var(--haint-d);border-radius:3px;padding:26px 28px;text-align:left}
+.gc-upload h3{font-size:1.8rem}
+.gc-fields{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px;margin-top:10px}
+.gc-field{display:flex;flex-direction:column}
+.gc-wide{grid-column:1/-1}
+.gc-field label{font-weight:700;color:var(--ink);font-size:1.15rem;margin-bottom:6px}
+.gc-opt{font-weight:400;color:#4a5a60}
+.gc-field input[type=text],.gc-field input[type=date]{font:inherit;font-size:1.15rem;padding:12px 14px;min-height:52px;border:2px solid #8a9aa0;border-radius:3px;background:#fff;color:var(--text);width:100%}
+.gc-field input[type=file]{font:inherit;font-size:1.1rem;padding:12px;border:2px dashed #8a9aa0;border-radius:3px;background:var(--cream);min-height:52px}
+.gc-field input[type=file]::file-selector-button{font:700 1.05rem var(--serif);text-transform:uppercase;letter-spacing:.06em;background:var(--ink);color:var(--cream);border:0;border-radius:3px;padding:10px 16px;margin-right:12px;cursor:pointer;min-height:44px}
+.gc-help{margin:6px 0 0;font-size:1rem;color:#4a5a60}
+.gc-preview{margin-top:12px}.gc-preview img{max-width:100%;max-height:320px;border:1px solid var(--tan);border-radius:3px}
+.gc-check{flex-direction:row;align-items:flex-start;gap:12px;background:var(--haint-tint);padding:14px 16px;border-radius:3px}
+.gc-check input{width:28px;height:28px;min-width:28px;margin:3px 0 0;accent-color:var(--ink);cursor:pointer}
+.gc-check label{margin:0;font-size:1.15rem;cursor:pointer}
+.gc-submit-row{margin:22px 0 6px}
+.gc-submit{font:inherit;font-family:var(--serif);text-transform:uppercase;font-weight:700;font-size:1.3rem;letter-spacing:.09em;cursor:pointer;margin-left:0}
+.gc-submit:disabled{opacity:.75;cursor:not-allowed;background:#F2B134;color:var(--ink)}
+.gc-msg{font-size:1.15rem;margin:8px 0}
+.gc-msg.gc-ok{color:#2d5a2a;font-weight:700}.gc-msg.gc-err{color:#8a2b1f;font-weight:700}
+#gc-lightbox{position:fixed;inset:0;background:rgba(12,24,30,.985);z-index:120;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+#gc-lightbox[hidden]{display:none}
+#gc-lightbox img{max-width:100%;max-height:78vh;border-radius:3px;border:1px solid var(--tan);cursor:zoom-out}
+#gc-lightbox p{color:var(--cream);margin:14px 12px 0;font-size:1.25rem;text-align:center;max-width:900px}
+.gc-lb-close{position:absolute;top:16px;right:16px;background:var(--cream);color:var(--ink);border:2px solid var(--tan);border-radius:3px;font:700 1.2rem var(--serif);text-transform:uppercase;letter-spacing:.06em;padding:10px 18px;min-height:48px;cursor:pointer}
+@media(max-width:640px){.gc-fields{grid-template-columns:1fr}.gc-upload{padding:20px 16px}.gc-banner{font-size:1.15rem}}
+/* Fix pre-existing mobile overflow: example tiles would not shrink below their text width */
+.gc-grid>*{min-width:0}
+@media(max-width:640px){.gc-grid:not(.gc-live){grid-template-columns:1fr}.gc-grid.gc-live{grid-template-columns:1fr 1fr;gap:14px}.gc-card figcaption{padding:10px}.gc-card figcaption strong{font-size:1.2rem}}

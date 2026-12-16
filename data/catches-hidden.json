@@ -1,0 +1,4 @@
+{
+  "_comment": "Moderation blocklist. Add the Cloudinary public_id (or the photo id shown in data/catches.json) of any photo to hide. Hidden photos disappear from the gallery as soon as this file is published, and the refresh skips them too. Example: \"hidden\": [\"palms-great-catches/abc123\"]",
+  "hidden": []
+}

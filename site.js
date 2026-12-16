@@ -45,3 +45,13 @@ sel.addEventListener('change',function(){var c=orig.slice();function v(a,k){var 
 if(sel.value==='rating')c.sort(function(a,b){return v(b,'rating')-v(a,'rating')||v(b,'reviews')-v(a,'reviews')});
 else if(sel.value==='reviews')c.sort(function(a,b){return v(b,'reviews')-v(a,'reviews')});
 c.forEach(function(x){g.appendChild(x)})})})();
+/* Great Catches banner: "N new fishing photos this week" (hidden when the count is 0) */
+(function(){
+var b=document.getElementById('gc-banner'); if(!b) return;
+fetch('data/catches.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+ var n=parseInt(d&&d.new_this_week,10)||0; if(n<1) return;
+ var txt=n+' new fishing photo'+(n===1?'':'s')+' this week';
+ b.innerHTML='<span aria-hidden="true">🎣</span> <strong>'+txt+'</strong> in Great Catches. <a href="fishing.html#great-catches">See the photos</a>';
+ b.hidden=false;
+}).catch(function(){});
+})();

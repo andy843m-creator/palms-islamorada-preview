@@ -65,12 +65,26 @@ jobs:
       - name: Build data/fishing.json
         if: steps.gate.outputs.go == '1'
         run: python3 scripts/build_fishing.py
+      # Great Catches gallery: same ~2-day cycle. Skips quietly (exit 0) until a
+      # Cloudinary cloud name is set in data/catches-config.json or the repo
+      # variable CATCHES_SOURCE_URL. Never fails the fishing refresh.
+      - name: Build data/catches.json (Great Catches)
+        if: steps.gate.outputs.go == '1'
+        continue-on-error: true
+        env:
+          CATCHES_SOURCE_URL: ${{ vars.CATCHES_SOURCE_URL }}
+          CATCHES_DIGEST_FILE: ${{ runner.temp }}/catches-digest.txt
+        run: |
+          python3 scripts/build_catches.py
+          # Optional email digest draft, shown in the run log only. Nothing is sent.
+          if [ -f "$CATCHES_DIGEST_FILE" ]; then echo "--- Great Catches digest draft (not sent) ---"; cat "$CATCHES_DIGEST_FILE"; fi
       - name: Commit
         if: steps.gate.outputs.go == '1'
         run: |
           git config user.name "palms-fishing-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/fishing.json
+          if [ -f data/catches.json ]; then git add data/catches.json; fi
           git diff --cached --quiet && exit 0
           git commit -m "Fishing report: refresh data $(TZ=America/New_York date '+%Y-%m-%d %H:%M ET')"
           git push
