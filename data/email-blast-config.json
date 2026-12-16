@@ -1,0 +1,4 @@
+{
+  "_comment": "EMAIL BLAST CONFIG. Paste the Google Apps Script web app URL (it looks like https://script.google.com/macros/s/.../exec) between the quotes on the web_app_url line. While it is empty, the 'Open email blast tool' button shows 'Not set up yet'. The web app itself must be deployed with restricted access so only the manager's Google account can open it.",
+  "web_app_url": ""
+}

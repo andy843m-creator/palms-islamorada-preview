@@ -37,6 +37,8 @@ table.br-table{width:100%;border-collapse:collapse;background:var(--white);font-
 .br-choice input{width:22px;height:22px;accent-color:var(--ink)}
 .br-recip{background:var(--haint-tint);border:1px solid var(--haint-d);border-left:5px solid var(--haint-d);padding:14px 18px;border-radius:3px;margin:8px 0 18px;color:var(--ink)}
 .br-sms{font-size:1.02rem;margin-top:6px}
+.eb-action{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.eb-action .btn{margin:6px 0}
 @media(max-width:760px){
  .br-tablewrap{overflow:visible}
  .br-table caption{display:block;width:100%;text-align:left;margin-bottom:10px}
@@ -137,6 +139,7 @@ table.br-table{width:100%;border-collapse:collapse;background:var(--white);font-
 <p class="br-sms" id="sms-count" hidden></p></div>
 </div>
 <p><button type="button" class="br-submit send" disabled aria-disabled="true">Send (coming soon)</button></p>
+<p class="eb-action" id="eb-action"><a class="btn" href="community.html#manager-email">Open email blast tool</a> <span class="small" style="display:block;flex-basis:100%">Email only. Opens the manager's panel on the Community page.</span></p>
 <p class="small">Sending happens through the chosen messaging service (for example Buildium announcements, email, or an SMS provider), never from this public site. Text messages may only go to people who have agreed to receive them.</p>
 </form>
 </div></section>

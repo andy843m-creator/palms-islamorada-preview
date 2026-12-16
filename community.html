@@ -23,6 +23,16 @@
 .ev-empty{font-size:1.3rem;background:var(--white);border:1px dashed var(--tan);padding:18px 20px;border-radius:3px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:420px){.ev-card{flex-direction:column;gap:12px}.ev-date{flex-basis:auto;display:flex;gap:10px;align-items:baseline;padding:6px 14px}.ev-day{font-size:2rem;margin:0}}
+</style><style>
+/* Manager email blast entry (community.html only) */
+.eb-tag{display:inline-block;background:#5A4620;color:#fff;font-weight:700;letter-spacing:.1em;font-size:.9rem;text-transform:uppercase;padding:3px 10px;border-radius:3px}
+.eb-preview{margin:12px 0 6px}
+.eb-preview label{display:block;font-weight:700;color:var(--ink);margin:10px 0 4px}
+.eb-preview input,.eb-preview textarea{width:100%;font:inherit;font-size:1.1rem;padding:10px 12px;min-height:50px;border:1px solid #8A8F98;border-radius:3px;background:#F1EFEA;color:#555}
+.eb-action{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.eb-action .btn{margin:0}
+.eb-btn[aria-disabled="true"]{opacity:.7;cursor:not-allowed}
+.eb-status{font-weight:700;color:#5A4620}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap"><a class="brand" href="index.html"><img src="images/web/palms-logo-horizontal-light.png" width="206" height="64" alt="The Palms of Islamorada logo"></a>
@@ -31,6 +41,20 @@
 <div class="hero small" style="--hero:url('images/web/moonlit-courtyard.jpg');--hero-pos:center 35%"><div class="hero-card"><h1>Community</h1><p>Your Palms neighbors and your owner portal, all in one place</p></div><svg class="deco-divider" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V27H514V22H538V17H562V12H582V8H618V12H638V17H662V22H686V27H1200V40Z" fill="#FAF7F0"/><path d="M0 26.5H514M686 26.5H1200" stroke="#C9B28B" stroke-width="1.5" fill="none"/><path d="M514 26.5V21.5H538V16.5H562V11.5H582V7.5H618V11.5H638V16.5H662V21.5H686V26.5" stroke="#C9B28B" stroke-width="1.5" fill="none"/></svg></div>
 <main id="main">
 <section id="events"><div class="wrap"><h2>Upcoming Events</h2><p class="small" id="events-note" hidden></p><div class="ev-grid" id="events-list" aria-live="polite"><p class="small">Loading events&hellip;</p></div></div></section>
+<section class="alt" id="manager-email"><div class="wrap"><h2>Email updates for owners &amp; guests</h2>
+<div class="grid">
+<div class="card" id="eb-panel"><p><span class="eb-tag">For the manager</span></p><h3>Send an email to all owners &amp; guests</h3>
+<p>Maria writes the subject and message in the email blast tool, which opens in a new tab. The tool only works when signed in to the authorized Google account, so visitors to this page cannot send anything.</p>
+<div class="eb-preview" aria-hidden="false"><p class="small"><strong>Preview of the tool</strong> (nothing typed here is sent or saved)</p>
+<label for="eb-subject">Subject</label><input id="eb-subject" type="text" disabled placeholder="Type the subject in the email blast tool">
+<label for="eb-body">Message</label><textarea id="eb-body" rows="4" disabled placeholder="Type the message in the email blast tool"></textarea></div>
+<p class="eb-action" id="eb-action"><span class="btn eb-btn" role="button" aria-disabled="true">Open email blast tool</span> <span class="eb-status" id="eb-status">Not set up yet</span></p>
+<p class="small">The contact list (names, emails and unit numbers) is kept in a private Google Sheet, never on this website.</p></div>
+<div class="card sage" id="email-list"><h3>Get on or off the email list</h3>
+<p>Want to receive association email updates, or stop receiving them? Contact our Community Association Manager, Maria Hamilothoris:</p>
+<ul class="checks"><li>Email: <a href="mailto:maria@thepalms33036.com">maria@thepalms33036.com</a></li><li>Phone: <a href="tel:9546099161">954-609-9161</a></li></ul>
+<p class="small">Every association email also includes these contact details at the bottom.</p></div>
+</div></div></section>
 <section><div class="wrap"><h2>Connect with The Palms</h2>
 <p>Both links open in a new tab. Close that tab when you're done and you're right back here.</p>
 <div class="grid">
@@ -50,4 +74,19 @@
 <p class="small">DRAFT website - not yet official. Photos shared by Palms owners in the community group. Owner portal powered by Buildium (separate site).</p>
 <p class="small"><a href="owners.html">Owners</a> · <a href="guests.html">Guests</a> · <a href="todo.html">Things to Do</a> · <a href="history.html">History</a> · <a href="community.html">Community</a> · <a href="fishing.html">Fishing</a> · <a href="vendors.html">Vendors</a> · <a href="contact.html">Contact</a></p></footer>
 <script src="events.js"></script>
+<script>
+/* Manager email blast entry: reads data/email-blast-config.json ("web_app_url").
+   Only links to the gated Apps Script web app; this page never sends email. */
+(function(){
+  var box=document.getElementById('eb-action'); if(!box) return;
+  fetch('data/email-blast-config.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(cfg){
+    var url=cfg&&typeof cfg.web_app_url==='string'?cfg.web_app_url.trim():'';
+    if(!/^https:\/\/script\.google\.com\//.test(url)) return; /* empty or unexpected: keep "Not set up yet" */
+    var a=document.createElement('a'); a.className='btn'; a.href=url; a.target='_blank'; a.rel='noopener noreferrer'; a.textContent='Open email blast tool';
+    box.innerHTML=''; box.appendChild(a);
+    var n=document.createElement('span'); n.className='small'; n.textContent='Opens in a new tab. Sign in with the authorized Google account.'; box.appendChild(n);
+  }).catch(function(){});
+})();
+</script>
+
 <script src="site.js"></script></body></html>
