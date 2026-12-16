@@ -1,0 +1,9 @@
+{
+  "_comment": "Sample events shown on community.html only while no Google Sheet is connected (see data/events-config.json). Start a sample event name with 'Sample:' so it is labeled as a sample.",
+  "events": [
+    {"event": "Sample: Oyster Night — under the tiki", "date": "12/22/2026", "start": "5 PM", "end": "7 PM", "location": "Tiki hut", "notes": "Bring a chair and a side dish to share.", "sample": true},
+    {"event": "Sample: Morning Coffee & Pastries", "date": "Jan 9, 2027", "start": "9:00 AM", "end": "", "location": "Community room", "notes": "Meet your neighbors for coffee.", "sample": true},
+    {"event": "Sample: Pool Deck Potluck", "date": "2027-02-13", "start": "17:00", "end": "19:00", "location": "Pool deck", "notes": "", "sample": true},
+    {"event": "Sample: Past Event (hidden automatically)", "date": "11/01/2026", "start": "6 PM", "end": "", "location": "Tiki hut", "notes": "This past sample should not appear.", "sample": true}
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "_comment": "UPCOMING EVENTS CONFIG. Paste the published Google Sheet CSV link between the quotes on the csv_url line below (it looks like https://docs.google.com/spreadsheets/d/e/2PACX-.../pub?output=csv). While csv_url is empty, the Community page shows the sample events in data/events.json.",
+  "csv_url": ""
+}
