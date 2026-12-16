@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Board / CAM Registry Mockup | The Palms of Islamorada</title>
+<meta name="description" content="Board and CAM only preview mockup with sample data. Not for public use.">
+<meta name="theme-color" content="#233C60"><link rel="icon" href="images/web/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="images/web/favicon-32.png"><link rel="apple-touch-icon" href="images/web/apple-touch-icon.png"><link rel="preload" href="fonts/D-DINCondensed-Bold.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/D-DIN.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css">
+<style>
+/* board-registry mockup only (scoped to this page) */
+.br-banner{background:#FFF3CD;border-bottom:3px solid #A38A5A;color:#5A4620;text-align:center;padding:14px 20px;font-weight:700;font-size:1.25rem;letter-spacing:.04em}
+.br-banner span{display:block;font-weight:400;font-size:1.05rem;margin-top:4px}
+.br-fields{display:grid;gap:16px 22px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.br-f label{display:block;font-weight:700;color:var(--ink);margin-bottom:6px}
+.br-opt{font-weight:400;color:var(--text)}
+.br-f input,.br-f select,.br-f textarea,.br-search input,.br-search select{width:100%;font:inherit;font-size:1.15rem;padding:12px 14px;min-height:52px;border:1px solid var(--ink);border-radius:3px;background:var(--white);color:var(--text)}
+.br-f textarea{min-height:150px;resize:vertical}
+.br-block{border:1px solid var(--tan);border-radius:3px;padding:18px 20px 20px;margin:20px 0;background:var(--white)}
+.br-block legend{font-family:var(--serif);text-transform:uppercase;letter-spacing:.06em;font-weight:700;font-size:1.4rem;color:var(--ink);padding:0 8px}
+.br-add{background:var(--white);color:var(--ink);border:2px solid var(--ink);border-radius:3px;font:700 1.1rem var(--serif);text-transform:uppercase;letter-spacing:.08em;padding:12px 22px;min-height:52px;cursor:pointer;margin:4px 8px 4px 0}
+.br-add:hover{background:var(--haint-tint)}
+.br-remove{background:none;border:0;color:var(--link);text-decoration:underline;font:inherit;font-size:1rem;cursor:pointer;padding:6px 0;min-height:44px}
+.br-submit{font:700 1.3rem var(--serif);text-transform:uppercase;letter-spacing:.09em;padding:14px 30px;min-height:52px;border:1px solid var(--tan);border-radius:3px;background:var(--ink);color:var(--cream);opacity:.75;cursor:not-allowed;margin:6px 0}
+.br-submit.send{background:#F2B134;color:var(--ink)}
+.br-tag{display:inline-block;background:#5A4620;color:#fff;font-weight:700;letter-spacing:.12em;font-size:.9rem;padding:3px 10px;border-radius:3px}
+.br-search{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end;margin:10px 0 6px}
+.br-search>div{flex:1 1 280px}
+.br-search label{display:block;font-weight:700;color:var(--ink);margin-bottom:6px}
+.br-tablewrap{overflow-x:auto;margin-top:14px}
+table.br-table{width:100%;border-collapse:collapse;background:var(--white);font-size:1.08rem}
+.br-table th,.br-table td{border:1px solid rgba(201,178,139,.8);padding:12px 14px;text-align:left;vertical-align:top}
+.br-table th{background:var(--ink);color:var(--cream);font-family:var(--serif);text-transform:uppercase;letter-spacing:.06em;font-size:1.15rem;font-weight:700}
+.br-table tbody tr:nth-child(even){background:var(--cream)}
+.br-count{font-weight:700;color:var(--ink)}
+.br-choices{border:0;padding:0;margin:0 0 18px}
+.br-choices legend{font-weight:700;color:var(--ink);margin-bottom:8px;font-size:1.15rem}
+.br-choice{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--ink);border-radius:3px;padding:10px 16px;min-height:52px;margin:0 8px 8px 0;cursor:pointer}
+.br-choice input{width:22px;height:22px;accent-color:var(--ink)}
+.br-recip{background:var(--haint-tint);border:1px solid var(--haint-d);border-left:5px solid var(--haint-d);padding:14px 18px;border-radius:3px;margin:8px 0 18px;color:var(--ink)}
+.br-sms{font-size:1.02rem;margin-top:6px}
+@media(max-width:760px){
+ .br-tablewrap{overflow:visible}
+ .br-table caption{display:block;width:100%;text-align:left;margin-bottom:10px}
+ table.br-table,table.br-table tbody,table.br-table tr,table.br-table td{display:block;width:100%}
+ table.br-table thead{position:absolute;left:-9999px}
+ .br-table tr{border:1px solid var(--tan);border-left:6px solid var(--ink);margin-bottom:16px;background:var(--white)}
+ .br-table td{border:0;border-bottom:1px solid rgba(201,178,139,.5);display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px}
+ .br-table td:before{content:attr(data-label) ":";font-weight:700;color:var(--ink)}
+}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="br-banner" role="note"><strong>BOARD / CAM ONLY - PREVIEW WITH SAMPLE DATA</strong><span>Design mockup for review by the board and community association manager. Every name, plate, phone number and count on this page is made-up example data. This page is not linked from the public site.</span></div>
+<header class="site"><div class="wrap"><a class="brand" href="index.html"><img src="images/web/palms-logo-horizontal-light.png" width="206" height="64" alt="The Palms of Islamorada logo"></a>
+<button class="menu-btn" aria-label="Menu" aria-expanded="false" id="menubtn">Menu</button>
+<nav id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="owners.html">Owners</a></li><li><a href="guests.html">Guests</a></li><li><a href="todo.html">Things to Do</a></li><li><a href="history.html">History</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="fishing.html">Fishing</a></li><li><a href="vendors.html">Vendors</a></li><li><a href="community.html">Community</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></header>
+<div class="hero small" style="--hero:url('images/web/aerial-building-front-ocean.jpg');--hero-pos:center 60%"><div class="hero-card"><h1>Guest &amp; Vehicle Registry</h1><p>Board and CAM mockup: registration, current registry and broadcast messages</p></div><svg class="deco-divider" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V27H514V22H538V17H562V12H582V8H618V12H638V17H662V22H686V27H1200V40Z" fill="#FAF7F0"/><path d="M0 26.5H514M686 26.5H1200" stroke="#C9B28B" stroke-width="1.5" fill="none"/><path d="M514 26.5V21.5H538V16.5H562V11.5H582V7.5H618V11.5H638V16.5H662V21.5H686V26.5" stroke="#C9B28B" stroke-width="1.5" fill="none"/></svg></div>
+<main id="main">
+
+<section id="about"><div class="wrap"><h2>Why we keep a guest registry</h2>
+<p>The association asks every current guest and renter to register each person staying in the unit, along with their vehicle's make and model, license plate and state, and a phone number or other way to reach them. If a vehicle has to be moved for construction, maintenance or an emergency, the board or the community association manager can quickly find out whose car it is and contact them.</p>
+<div class="notice"><strong>Association use only.</strong> Registry information is used only by the board and the community association manager to manage the property. It is not posted publicly, and it is not sold or shared with anyone outside the association.</div>
+<p class="small">Owners already register guests in writing, in advance, with the manager's office, including the guest's name, address and car license tag number. This registry is meant to make that information easy to find when it is needed.</p>
+</div></section>
+
+<section class="alt" id="register"><div class="wrap"><h2>Guest &amp; vehicle registration</h2>
+<p><span class="br-tag">GUEST-FACING INTAKE</span></p>
+<p>This is the form that would be shared with owners, renters and guests as a private link (for example a Google Form, or a form in the Buildium owner portal). It is shown here for review only.</p>
+<div class="notice"><strong>Please don't type real information here.</strong> This preview is on a public website, and anything typed into this mockup stays in your browser only. It is not sent or saved anywhere.</div>
+<form id="br-form" autocomplete="off" novalidate>
+<fieldset class="br-block"><legend>Stay details</legend>
+<div class="br-fields">
+<div class="br-f"><label for="unit">Unit number</label><input id="unit" name="unit" type="text" inputmode="numeric"></div>
+<div class="br-f"><label for="host">Host owner name</label><input id="host" name="host" type="text"></div>
+<div class="br-f"><label for="arrive">Arrival date</label><input id="arrive" name="arrive" type="date"></div>
+<div class="br-f"><label for="depart">Departure date</label><input id="depart" name="depart" type="date"></div>
+</div></fieldset>
+<h3>Guests</h3>
+<div id="guests"><fieldset class="br-block" data-kind="guest"><legend>Guest 1</legend>
+<div class="br-fields">
+<div class="br-f br-wide"><label for="g1-name">Full name</label><input id="g1-name" name="guest1_name" type="text" autocomplete="off"></div>
+<div class="br-f"><label for="g1-phone">Phone</label><input id="g1-phone" name="guest1_phone" type="tel" autocomplete="off"></div>
+<div class="br-f"><label for="g1-email">Email <span class="br-opt">(optional)</span></label><input id="g1-email" name="guest1_email" type="email" autocomplete="off"></div>
+</div></fieldset></div>
+<p><button type="button" class="br-add" id="add-guest">+ Add another guest</button></p>
+<h3>Vehicles</h3>
+<div id="vehicles"><fieldset class="br-block" data-kind="vehicle"><legend>Vehicle 1</legend>
+<div class="br-fields">
+<div class="br-f"><label for="v1-make">Make</label><input id="v1-make" name="vehicle1_make" type="text" autocomplete="off"></div>
+<div class="br-f"><label for="v1-model">Model</label><input id="v1-model" name="vehicle1_model" type="text" autocomplete="off"></div>
+<div class="br-f"><label for="v1-color">Color</label><input id="v1-color" name="vehicle1_color" type="text" autocomplete="off"></div>
+<div class="br-f"><label for="v1-plate">License plate number</label><input id="v1-plate" name="vehicle1_plate" type="text" autocomplete="off" autocapitalize="characters"></div>
+<div class="br-f"><label for="v1-state">Plate state</label><select id="v1-state" name="vehicle1_state"><option>AL</option><option>AK</option><option>AZ</option><option>AR</option><option>CA</option><option>CO</option><option>CT</option><option>DE</option><option>DC</option><option selected>FL</option><option>GA</option><option>HI</option><option>ID</option><option>IL</option><option>IN</option><option>IA</option><option>KS</option><option>KY</option><option>LA</option><option>ME</option><option>MD</option><option>MA</option><option>MI</option><option>MN</option><option>MS</option><option>MO</option><option>MT</option><option>NE</option><option>NV</option><option>NH</option><option>NJ</option><option>NM</option><option>NY</option><option>NC</option><option>ND</option><option>OH</option><option>OK</option><option>OR</option><option>PA</option><option>RI</option><option>SC</option><option>SD</option><option>TN</option><option>TX</option><option>UT</option><option>VT</option><option>VA</option><option>WA</option><option>WV</option><option>WI</option><option>WY</option><option>Other / non-US</option></select></div>
+<div class="br-f"><label for="v1-spot">Parking spot <span class="br-opt">(if assigned)</span></label><input id="v1-spot" name="vehicle1_spot" type="text" autocomplete="off"></div>
+</div></fieldset></div>
+<p><button type="button" class="br-add" id="add-vehicle">+ Add another vehicle</button></p>
+<p><button type="submit" class="br-submit" disabled aria-disabled="true">Submit (coming soon)</button></p>
+<p class="small">Submissions will go to a private association form, either a Google Form or the Buildium owner portal (pending). Nothing submitted through this preview is collected.</p>
+</form>
+</div></section>
+
+<section id="registry"><div class="wrap"><h2>Current registry</h2>
+<p class="notice"><strong>Live registry is visible only to the board and community association manager in the private owner portal. The table below shows example data.</strong></p>
+<div class="br-search" role="search">
+<div><label for="reg-q">Search by plate or unit</label><input id="reg-q" type="search" placeholder="e.g. ABC-123 or Unit 000" autocomplete="off"></div>
+<div><label for="reg-by">Search in</label><select id="reg-by"><option value="both">Plate or unit</option><option value="plate">Plate only</option><option value="unit">Unit only</option></select></div>
+</div>
+<p class="br-count" id="reg-count" aria-live="polite"></p>
+<div class="br-tablewrap"><table class="br-table" id="reg-table">
+<caption class="small" style="text-align:left;margin-bottom:8px">Example registry view for the manager. All rows are sample data.</caption>
+<thead><tr><th scope="col">Unit</th><th scope="col">Guest(s)</th><th scope="col">Dates</th><th scope="col">Vehicle</th><th scope="col">Plate/State</th><th scope="col">Contact</th></tr></thead>
+<tbody>
+<tr data-unit="000" data-plate="FL ABC-123"><td data-label="Unit"><span class="br-tag">EXAMPLE</span> Unit 000</td><td data-label="Guest(s)">Example Guest A<br>Example Guest B</td><td data-label="Dates">Jan 5 &ndash; Feb 2 (example)</td><td data-label="Vehicle">Example sedan, blue</td><td data-label="Plate/State">FL ABC-123 (example)</td><td data-label="Contact">555-0100 (example)<br>example-a@example.com</td></tr>
+<tr data-unit="001" data-plate="GA XYZ-789"><td data-label="Unit"><span class="br-tag">EXAMPLE</span> Unit 001</td><td data-label="Guest(s)">Example Guest C</td><td data-label="Dates">Jan 10 &ndash; Feb 10 (example)</td><td data-label="Vehicle">Example SUV, white</td><td data-label="Plate/State">GA XYZ-789 (example)</td><td data-label="Contact">555-0101 (example)</td></tr>
+<tr data-unit="002" data-plate="FL DEF-456 FL GHI-321"><td data-label="Unit"><span class="br-tag">EXAMPLE</span> Unit 002</td><td data-label="Guest(s)">Example Renter D<br>Example Renter E</td><td data-label="Dates">Dec 1 &ndash; Mar 31 (example)</td><td data-label="Vehicle">Example truck, silver<br>Example hatchback, red</td><td data-label="Plate/State">FL DEF-456 (example)<br>FL GHI-321 (example)</td><td data-label="Contact">555-0102 (example)</td></tr>
+</tbody></table></div>
+<p id="reg-none" class="notice" hidden>No example rows match that search.</p>
+</div></section>
+
+<section class="alt" id="broadcast"><div class="wrap"><h2>Broadcast message</h2>
+<p><span class="br-tag">MOCKUP</span></p>
+<p>A draft panel for sending one message to a group, such as asking current guests to move cars for scheduled work. Nothing can be sent from this page.</p>
+<form id="bc-form" autocomplete="off" novalidate>
+<fieldset class="br-choices"><legend>Send to</legend>
+<label class="br-choice"><input type="radio" name="group" value="owners" checked> All owners</label>
+<label class="br-choice"><input type="radio" name="group" value="guests"> All current renters/guests</label>
+<label class="br-choice"><input type="radio" name="group" value="everyone"> Everyone</label>
+<label class="br-choice"><input type="radio" name="group" value="floor"> By building/floor</label>
+</fieldset>
+<div class="br-fields" id="floor-wrap" hidden><div class="br-f"><label for="floor">Building/floor</label><select id="floor"><option value="f2">2nd floor (example)</option><option value="f3">3rd floor (example)</option><option value="f4">4th floor (example)</option></select></div></div>
+<fieldset class="br-choices" style="margin-top:16px"><legend>Channel</legend>
+<label class="br-choice"><input type="radio" name="channel" value="email" checked> Email</label>
+<label class="br-choice"><input type="radio" name="channel" value="sms"> Text (SMS)</label>
+</fieldset>
+<div class="br-recip" id="recip" aria-live="polite"></div>
+<div class="br-fields">
+<div class="br-f br-wide" id="subject-wrap"><label for="subject">Subject</label><input id="subject" type="text" placeholder="Example: Parking lot work on Tuesday"></div>
+<div class="br-f br-wide" style="grid-column:1/-1"><label for="message">Message</label><textarea id="message" placeholder="Example: Please move vehicles from the north lot before 8 AM Tuesday for resurfacing."></textarea>
+<p class="br-sms" id="sms-count" hidden></p></div>
+</div>
+<p><button type="button" class="br-submit send" disabled aria-disabled="true">Send (coming soon)</button></p>
+<p class="small">Sending happens through the chosen messaging service (for example Buildium announcements, email, or an SMS provider), never from this public site. Text messages may only go to people who have agreed to receive them.</p>
+</form>
+</div></section>
+
+<section id="contact"><div class="wrap"><h2>Questions?</h2>
+<div class="grid"><div class="card sage" id="cam-contact"><h3>Community Association Manager</h3>
+<p>Name: Maria Hamilophoris<br>Phone: <a href="tel:9546099161">954-609-9161</a><br>Email: <a href="mailto:maria@thepalms33036.com">maria@thepalms33036.com</a><br>In office: Monday–Wednesday, 10:30 AM–3:30 PM<br>Available: Monday–Friday, 8 AM–4 PM</p></div></div>
+</div></section>
+</main>
+<footer><a class="footer-logo" href="index.html"><img src="images/web/palms-logo-light.png" width="200" height="183" alt="The Palms of Islamorada logo"></a><p>The Palms of Islamorada · 79901 Overseas Highway · Mile Marker 79.9 · Islamorada, FL</p>
+<p class="small">DRAFT website - not yet official. Photos shared by Palms owners in the community group. Owner portal powered by Buildium (separate site).</p>
+<p class="small"><a href="owners.html">Owners</a> · <a href="guests.html">Guests</a> · <a href="todo.html">Things to Do</a> · <a href="history.html">History</a> · <a href="community.html">Community</a> · <a href="fishing.html">Fishing</a> · <a href="vendors.html">Vendors</a> · <a href="contact.html">Contact</a></p></footer>
+<script src="site.js"></script>
+<script>
+(function(){
+// Add another guest / vehicle (mockup only; nothing is submitted)
+var form=document.getElementById('br-form');
+form.addEventListener('submit',function(e){e.preventDefault()});
+function adder(btnId,listId,kind,label){
+ var btn=document.getElementById(btnId),list=document.getElementById(listId),n=1,pre=kind==='guest'?'g':'v';
+ btn.addEventListener('click',function(){
+  n++;
+  var first=list.querySelector('.br-block'),c=first.cloneNode(true);
+  c.querySelector('legend').textContent=label+' '+n;
+  c.querySelectorAll('input,select').forEach(function(el){
+   var old=el.id,id=pre+n+old.slice(2);
+   el.id=id; el.name=(el.name||'').replace(/\d+/,String(n));
+   if(el.tagName==='SELECT'){for(var i=0;i<el.options.length;i++)el.options[i].selected=el.options[i].defaultSelected}else{el.value=''}
+   var lab=c.querySelector('label[for="'+old+'"]'); if(lab)lab.setAttribute('for',id);
+  });
+  var rm=document.createElement('button'); rm.type='button'; rm.className='br-remove'; rm.textContent='Remove this '+kind;
+  rm.addEventListener('click',function(){c.remove();btn.focus()});
+  c.appendChild(rm); list.appendChild(c); c.querySelector('input').focus();
+ });
+}
+adder('add-guest','guests','guest','Guest');
+adder('add-vehicle','vehicles','vehicle','Vehicle');
+
+// Registry search on sample data
+var q=document.getElementById('reg-q'),by=document.getElementById('reg-by'),rows=[].slice.call(document.querySelectorAll('#reg-table tbody tr')),cnt=document.getElementById('reg-count'),none=document.getElementById('reg-none');
+function norm(s){return (s||'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function search(){
+ var t=norm(q.value).replace(/^unit/,''),mode=by.value,shown=0;
+ rows.forEach(function(r){
+  var u=norm(r.dataset.unit),p=norm(r.dataset.plate);
+  var ok=!t||(mode!=='plate'&&u.indexOf(t)>-1)||(mode!=='unit'&&p.indexOf(t)>-1);
+  r.hidden=!ok; if(ok)shown++;
+ });
+ cnt.textContent='Showing '+shown+' of '+rows.length+' example rows.';
+ none.hidden=shown>0;
+}
+q.addEventListener('input',search); by.addEventListener('change',search); search();
+
+// Broadcast mockup: recipient preview + SMS counter (sample counts, clearly example)
+var sample={owners:24,guests:5,f2:9,f3:10,f4:10,smsOwners:20,smsGuests:4,smsf2:8,smsf3:8,smsf4:9};
+var recip=document.getElementById('recip'),floorWrap=document.getElementById('floor-wrap'),floor=document.getElementById('floor'),subjWrap=document.getElementById('subject-wrap'),msg=document.getElementById('message'),sms=document.getElementById('sms-count');
+function val(n){var el=document.querySelector('input[name="'+n+'"]:checked');return el?el.value:''}
+function update(){
+ var g=val('group'),ch=val('channel'),isSms=ch==='sms',total,reach,label;
+ floorWrap.hidden=g!=='floor';
+ if(g==='owners'){total=sample.owners;reach=sample.smsOwners;label='all owners'}
+ else if(g==='guests'){total=sample.guests;reach=sample.smsGuests;label='all current renters/guests'}
+ else if(g==='everyone'){total=sample.owners+sample.guests;reach=sample.smsOwners+sample.smsGuests;label='everyone (owners and current renters/guests)'}
+ else {var f=floor.value;total=sample[f];reach=sample['sms'+f];label=floor.options[floor.selectedIndex].text.replace(' (example)','')}
+ var txt='Recipients (example data): '+total+' in '+label+' by '+(isSms?'text (SMS)':'email')+'.';
+ if(isSms) txt+=' '+reach+' of them have a mobile number and agreed to texts (example).';
+ recip.textContent=txt;
+ subjWrap.hidden=isSms; sms.hidden=!isSms; count();
+}
+function count(){
+ var len=msg.value.length,seg=len===0?1:Math.ceil(len/160);
+ sms.textContent=len+' character'+(len===1?'':'s')+' \u00b7 '+seg+' text segment'+(seg===1?'':'s')+' (a standard SMS holds 160 characters; longer messages are sent as several).';
+}
+document.querySelectorAll('#bc-form input[type=radio]').forEach(function(r){r.addEventListener('change',update)});
+floor.addEventListener('change',update); msg.addEventListener('input',count);
+document.getElementById('bc-form').addEventListener('submit',function(e){e.preventDefault()});
+update();
+})();
+</script>
+</body></html>
