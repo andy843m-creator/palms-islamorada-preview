@@ -133,7 +133,7 @@
   "conditions": {
    "wind_trend": "steady",
    "wind_now": "N 22 kt, gusts 27 kt",
-   "outlook": "Winds are forecast to stay fairly steady, around 19 knots most days.",
+   "outlook": "Winds are forecast to stay fairly steady, around 20 knots most days.",
    "rough_now": true,
    "calm_ahead": false,
    "seas_near": "2-4 ft over the week (today up to 4 ft)",
@@ -155,8 +155,8 @@
    {
     "date": "2026-12-17",
     "day": "Thu",
-    "wind_kt": 20,
-    "gust_kt": 23,
+    "wind_kt": 21,
+    "gust_kt": 24,
     "dir": "E"
    },
    {
@@ -196,8 +196,8 @@
    }
   ]
  },
- "generated": "2026-12-16T10:01-05:00",
- "generated_label": "Wednesday, December 16, 2026 at 10:01 AM ET",
+ "generated": "2026-12-16T10:57-05:00",
+ "generated_label": "Wednesday, December 16, 2026 at 10:57 AM ET",
  "location": "The Palms of Islamorada, MM 79.9 oceanside",
  "stations": {
   "tide_ocean": "8723814",
@@ -680,11 +680,11 @@
   {
    "zone": "GMZ042",
    "name": "Hawk Channel, Ocean Reef to Craig Key (out to the reef)",
-   "updated": "2026-12-16T04:29:00-05:00",
+   "updated": "2026-12-16T10:48:00-05:00",
    "periods": [
     {
-     "name": "Today",
-     "text": "North winds 20 to 25 knots, becoming northeast and decreasing to near 20 knots. Seas 2 to 4 feet, occasionally to 5 feet, except 5 to 7 feet, occasionally to 9 feet west of Cosgrove Shoal Light. Nearshore waters very rough, becoming rough. A slight chance of showers."
+     "name": "This Afternoon",
+     "text": "North to northeast winds 20 to 25 knots, becoming northeast and decreasing to near 20 knots. Seas 2 to 4 feet, occasionally to 5 feet, except 5 to 7 feet, occasionally to 9 feet west of Cosgrove Shoal Light. Nearshore waters very rough, becoming rough. A slight chance of showers."
     },
     {
      "name": "Tonight",
@@ -741,8 +741,8 @@
   }
  ],
  "water_temp": {
-  "f": 74.3,
-  "time": "Dec 16, 9:54 AM",
+  "f": 74.1,
+  "time": "Dec 16, 10:48 AM",
   "station": "Vaca Key, Florida Bay (8723970)"
  },
  "errors": []
