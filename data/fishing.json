@@ -4,7 +4,7 @@
    {
     "key": "backcountry",
     "title": "Backcountry",
-    "text": "Typical for December: redfish, jacks and sea trout are usually the top targets. Bay and mangrove shorelines are the most protected water when the wind blows.",
+    "text": "Typical for January: redfish, jacks and sea trout are usually the top targets. Light wind makes the mangrove shorelines and channels easy to fish.",
     "species": [
      {
       "name": "Redfish",
@@ -36,7 +36,7 @@
    {
     "key": "flats",
     "title": "Flats",
-    "text": "Typical for December: barracuda and sea trout are usually the top targets. Sight fishing needs calm, clear water, so wait for the lighter days.",
+    "text": "Typical for January: barracuda and sea trout are usually the top targets. Light wind and clear water favor sight fishing.",
     "species": [
      {
       "name": "Barracuda",
@@ -68,13 +68,8 @@
    {
     "key": "reef",
     "title": "Reef",
-    "text": "Typical for December: grouper is usually the top target. Seas on the reef line are rough early in the week; conditions look better later in the week.",
+    "text": "Typical for January: yellowtail snapper is usually the top target. Seas look manageable for the reef line.",
     "species": [
-     {
-      "name": "Grouper",
-      "rating": "Excellent",
-      "note": "gag closed after Aug 1; others open, rules apply"
-     },
      {
       "name": "Yellowtail snapper",
       "rating": "Good",
@@ -91,6 +86,11 @@
       "note": null
      },
      {
+      "name": "Grouper",
+      "rating": "Fair",
+      "note": "closed Jan 1 - Apr 30"
+     },
+     {
       "name": "Mangrove snapper",
       "rating": "Fair",
       "note": null
@@ -100,7 +100,7 @@
    {
     "key": "offshore",
     "title": "Offshore / Deep Sea",
-    "text": "Typical for December: sailfish and kingfish are usually the top targets. Offshore seas reach about 6 ft at times this week, so pick your day.",
+    "text": "Typical for January: sailfish and kingfish are usually the top targets. Offshore seas reach about 6 ft at times this week, so pick your day.",
     "species": [
      {
       "name": "Sailfish",
@@ -132,72 +132,72 @@
   ],
   "conditions": {
    "wind_trend": "steady",
-   "wind_now": "N 20 kt, gusts 26 kt",
-   "outlook": "Winds are forecast to stay fairly steady, around 16 knots most days. The first lighter day (12 knots or less) looks like Sun.",
-   "rough_now": true,
+   "wind_now": "N 13 kt, gusts 17 kt",
+   "outlook": "Winds are forecast to stay fairly steady, around 13 knots most days. The first lighter day (12 knots or less) looks like Wed.",
+   "rough_now": false,
    "calm_ahead": true,
-   "seas_near": "2-4 ft over the week (today up to 4 ft)",
-   "seas_off": "2-6 ft over the week (today up to 6 ft)",
-   "water": "64-77\u00b0F",
-   "water_hi": 77,
-   "water_lo": 64,
-   "moon": "Last Quarter, 43% lit",
+   "seas_near": "1-4 ft over the week (today up to 3 ft)",
+   "seas_off": "2-6 ft over the week (today up to 4 ft)",
+   "water": "65-78\u00b0F",
+   "water_hi": 78,
+   "water_lo": 65,
+   "moon": "Waning Crescent, 24% lit",
    "tides": "Moderate tides this week (between quarter moons). Plan around moving water rather than slack tide."
   },
   "wind_days": [
    {
-    "date": "2026-12-31",
-    "day": "Thu",
-    "wind_kt": 20,
-    "gust_kt": 26,
-    "dir": "N"
-   },
-   {
-    "date": "2027-01-01",
-    "day": "Fri",
-    "wind_kt": 18,
-    "gust_kt": 24,
-    "dir": "N"
-   },
-   {
     "date": "2027-01-02",
     "day": "Sat",
     "wind_kt": 13,
-    "gust_kt": 16,
+    "gust_kt": 17,
     "dir": "N"
    },
    {
     "date": "2027-01-03",
     "day": "Sun",
-    "wind_kt": 10,
-    "gust_kt": 12,
-    "dir": "NE"
+    "wind_kt": 14,
+    "gust_kt": 19,
+    "dir": "N"
    },
    {
     "date": "2027-01-04",
     "day": "Mon",
-    "wind_kt": 22,
-    "gust_kt": 26,
+    "wind_kt": 18,
+    "gust_kt": 22,
     "dir": "NE"
    },
    {
     "date": "2027-01-05",
     "day": "Tue",
     "wind_kt": 17,
-    "gust_kt": 26,
-    "dir": "E"
+    "gust_kt": 22,
+    "dir": "NE"
    },
    {
     "date": "2027-01-06",
     "day": "Wed",
-    "wind_kt": 15,
-    "gust_kt": 22,
+    "wind_kt": 12,
+    "gust_kt": 17,
+    "dir": "NE"
+   },
+   {
+    "date": "2027-01-07",
+    "day": "Thu",
+    "wind_kt": 10,
+    "gust_kt": 16,
     "dir": "E"
+   },
+   {
+    "date": "2027-01-08",
+    "day": "Fri",
+    "wind_kt": 10,
+    "gust_kt": 12,
+    "dir": "NE"
    }
   ]
  },
- "generated": "2026-12-31T06:52-05:00",
- "generated_label": "Thursday, December 31, 2026 at 6:52 AM ET",
+ "generated": "2027-01-02T06:02-05:00",
+ "generated_label": "Saturday, January 2, 2027 at 6:02 AM ET",
  "location": "The Palms of Islamorada, MM 79.9 oceanside",
  "stations": {
   "tide_ocean": "8723814",
@@ -217,135 +217,6 @@
   ]
  },
  "days": [
-  {
-   "date": "2026-12-31",
-   "label": "Thu, Dec 31",
-   "sunrise": "7:08 AM",
-   "sunset": "5:46 PM",
-   "moon": {
-    "phase": "Last Quarter",
-    "illumination": 41,
-    "rise": "12:52 AM",
-    "set": "12:30 PM"
-   },
-   "solunar": {
-    "major": [
-     "5:44 AM - 7:44 AM",
-     "6:06 PM - 8:06 PM"
-    ],
-    "minor": [
-     "12:22 AM - 1:22 AM",
-     "12:00 PM - 1:00 PM"
-    ],
-    "rating": "Fair"
-   },
-   "tides_ocean": [
-    {
-     "type": "High",
-     "time": "3:00 AM",
-     "ft": 2.0
-    },
-    {
-     "type": "Low",
-     "time": "9:09 AM",
-     "ft": 0.3
-    },
-    {
-     "type": "High",
-     "time": "3:10 PM",
-     "ft": 1.9
-    },
-    {
-     "type": "Low",
-     "time": "9:34 PM",
-     "ft": -0.1
-    }
-   ],
-   "tides_bay": [
-    {
-     "type": "High",
-     "time": "4:35 AM",
-     "ft": 0.4
-    },
-    {
-     "type": "Low",
-     "time": "11:22 AM",
-     "ft": 0.1
-    },
-    {
-     "type": "High",
-     "time": "4:36 PM",
-     "ft": 0.5
-    }
-   ]
-  },
-  {
-   "date": "2027-01-01",
-   "label": "Fri, Jan 1",
-   "sunrise": "7:08 AM",
-   "sunset": "5:46 PM",
-   "moon": {
-    "phase": "Last Quarter",
-    "illumination": 31,
-    "rise": "1:48 AM",
-    "set": "1:04 PM"
-   },
-   "solunar": {
-    "major": [
-     "6:28 AM - 8:28 AM",
-     "6:52 PM - 8:52 PM"
-    ],
-    "minor": [
-     "1:18 AM - 2:18 AM",
-     "12:34 PM - 1:34 PM"
-    ],
-    "rating": "Fair"
-   },
-   "tides_ocean": [
-    {
-     "type": "High",
-     "time": "3:59 AM",
-     "ft": 1.9
-    },
-    {
-     "type": "Low",
-     "time": "10:05 AM",
-     "ft": 0.5
-    },
-    {
-     "type": "High",
-     "time": "4:03 PM",
-     "ft": 1.8
-    },
-    {
-     "type": "Low",
-     "time": "10:30 PM",
-     "ft": -0.1
-    }
-   ],
-   "tides_bay": [
-    {
-     "type": "Low",
-     "time": "12:45 AM",
-     "ft": 0.0
-    },
-    {
-     "type": "High",
-     "time": "6:05 AM",
-     "ft": 0.3
-    },
-    {
-     "type": "Low",
-     "time": "12:06 PM",
-     "ft": 0.2
-    },
-    {
-     "type": "High",
-     "time": "5:29 PM",
-     "ft": 0.6
-    }
-   ]
-  },
   {
    "date": "2027-01-02",
    "label": "Sat, Jan 2",
@@ -674,75 +545,208 @@
      "ft": 0.6
     }
    ]
+  },
+  {
+   "date": "2027-01-07",
+   "label": "Thu, Jan 7",
+   "sunrise": "7:10 AM",
+   "sunset": "5:50 PM",
+   "moon": {
+    "phase": "New Moon",
+    "illumination": 0,
+    "rise": "7:08 AM",
+    "set": "5:46 PM"
+   },
+   "solunar": {
+    "major": [
+     "11:26 AM - 1:26 PM"
+    ],
+    "minor": [
+     "6:38 AM - 7:38 AM",
+     "5:16 PM - 6:16 PM"
+    ],
+    "rating": "Excellent"
+   },
+   "tides_ocean": [
+    {
+     "type": "Low",
+     "time": "2:22 AM",
+     "ft": -0.2
+    },
+    {
+     "type": "High",
+     "time": "8:51 AM",
+     "ft": 2.0
+    },
+    {
+     "type": "Low",
+     "time": "2:49 PM",
+     "ft": 0.3
+    },
+    {
+     "type": "High",
+     "time": "8:52 PM",
+     "ft": 1.8
+    }
+   ],
+   "tides_bay": [
+    {
+     "type": "Low",
+     "time": "5:44 AM",
+     "ft": -0.1
+    },
+    {
+     "type": "High",
+     "time": "11:01 AM",
+     "ft": 0.3
+    },
+    {
+     "type": "Low",
+     "time": "4:52 PM",
+     "ft": 0.1
+    },
+    {
+     "type": "High",
+     "time": "10:06 PM",
+     "ft": 0.6
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "label": "Fri, Jan 8",
+   "sunrise": "7:10 AM",
+   "sunset": "5:50 PM",
+   "moon": {
+    "phase": "New Moon",
+    "illumination": 1,
+    "rise": "7:50 AM",
+    "set": "6:40 PM"
+   },
+   "solunar": {
+    "major": [
+     "12:14 PM - 2:14 PM",
+     "11:50 PM - 1:50 AM"
+    ],
+    "minor": [
+     "7:20 AM - 8:20 AM",
+     "6:10 PM - 7:10 PM"
+    ],
+    "rating": "Excellent"
+   },
+   "tides_ocean": [
+    {
+     "type": "Low",
+     "time": "3:00 AM",
+     "ft": -0.2
+    },
+    {
+     "type": "High",
+     "time": "9:28 AM",
+     "ft": 2.0
+    },
+    {
+     "type": "Low",
+     "time": "3:27 PM",
+     "ft": 0.2
+    },
+    {
+     "type": "High",
+     "time": "9:31 PM",
+     "ft": 1.8
+    }
+   ],
+   "tides_bay": [
+    {
+     "type": "Low",
+     "time": "6:17 AM",
+     "ft": -0.1
+    },
+    {
+     "type": "High",
+     "time": "11:28 AM",
+     "ft": 0.3
+    },
+    {
+     "type": "Low",
+     "time": "5:30 PM",
+     "ft": 0.1
+    },
+    {
+     "type": "High",
+     "time": "10:44 PM",
+     "ft": 0.6
+    }
+   ]
   }
  ],
  "marine": [
   {
    "zone": "GMZ042",
    "name": "Hawk Channel, Ocean Reef to Craig Key (out to the reef)",
-   "updated": "2026-12-31T05:01:00-05:00",
+   "updated": "2027-01-02T04:29:00-05:00",
    "periods": [
     {
      "name": "Today",
-     "text": "North winds 15 to 20 knots, increasing to near 20 knots early. Winds then decreasing to 15 to 20 knots late. Seas 2 to 3 feet, except 4 to 5 feet, occasionally to 6 feet west of Cosgrove Shoal Light. Nearshore waters choppy to rough. A slight chance of showers."
+     "text": "North to northeast winds near 15 knots, decreasing to near 10 knots. Seas 2 to 3 feet, subsiding to 1 to 2 feet. Nearshore waters a moderate chop, becoming a light to moderate chop."
     },
     {
      "name": "Tonight",
-     "text": "North to northeast winds 15 to 20 knots. Seas 2 to 3 feet, except 3 to 4 feet, occasionally to 5 feet west of Cosgrove Shoal Light. Nearshore waters choppy."
+     "text": "North to northeast winds 10 to 15 knots. Seas 1 to 2 feet. Nearshore waters a light to moderate chop."
     },
     {
-     "name": "Friday",
-     "text": "Northeast winds 15 to 20 knots, decreasing to near 15 knots. Seas 2 to 3 feet, except 3 to 4 feet, occasionally to 5 feet west of Cosgrove Shoal Light. Nearshore waters choppy, becoming a moderate chop."
-    },
-    {
-     "name": "Friday Night",
-     "text": "Northeast winds near 15 knots, decreasing to 10 to 15 knots. Seas 1 to 2 feet, except 2 to 3 feet west of Cosgrove Shoal Light. Nearshore waters a moderate chop, becoming a light to moderate chop."
-    },
-    {
-     "name": "Saturday",
-     "text": "Northeast winds 10 to 15 knots. Seas 2 to 3 feet. Nearshore waters a light to moderate chop."
-    },
-    {
-     "name": "Saturday Night",
+     "name": "Sunday",
      "text": "Northeast winds 10 to 15 knots. Seas 1 to 2 feet. Nearshore waters a light to moderate chop."
+    },
+    {
+     "name": "Sunday Night",
+     "text": "Northeast winds 10 to 15 knots. Seas 1 to 2 feet. Nearshore waters a light to moderate chop. A slight chance of showers."
+    },
+    {
+     "name": "Monday",
+     "text": "Northeast winds 10 to 15 knots, increasing to near 15 knots. Seas 2 to 3 feet. Nearshore waters a light to moderate chop, becoming a moderate chop. A slight chance of showers."
+    },
+    {
+     "name": "Monday Night",
+     "text": "Northeast to east winds 15 to 20 knots. Seas 2 to 4 feet, occasionally to 5 feet. Nearshore waters choppy. A slight chance of showers."
     }
    ]
   },
   {
    "zone": "GMZ052",
    "name": "Straits of Florida, Ocean Reef to Craig Key (out 20 NM)",
-   "updated": "2026-12-31T05:01:00-05:00",
+   "updated": "2027-01-02T04:29:00-05:00",
    "periods": [
     {
      "name": "Today",
-     "text": "North winds near 20 knots, increasing to 20 to 25 knots. Seas 5 to 7 feet, occasionally to 8 feet. Except off of the Upper Keys, seas building to 5 to 8 feet, occasionally to 9 feet. Wave Detail: North to northeast 6 feet at 6 seconds. A chance of showers."
+     "text": "Northeast winds near 15 knots, decreasing to 10 to 15 knots. Seas 3 to 5 feet, occasionally to 6 feet, subsiding to 2 to 4 feet, occasionally to 5 feet. Wave Detail: Northeast to east 4 feet at 6 seconds."
     },
     {
      "name": "Tonight",
-     "text": "North to northeast winds 20 to 25 knots, decreasing to near 20 knots. Seas subsiding to 5 to 7 feet, occasionally to 9 feet. Wave Detail: North to northeast 7 feet at 7 seconds. A slight chance of showers."
+     "text": "Northeast winds 10 to 15 knots. Seas subsiding to 2 to 3 feet. Wave Detail: Northeast 3 feet at 6 seconds."
     },
     {
-     "name": "Friday",
-     "text": "Northeast winds 15 to 20 knots. Seas 5 to 7 feet, occasionally to 9 feet, subsiding to 4 to 5 feet, occasionally to 6 feet in the afternoon. Wave Detail: Northeast 6 feet at 7 seconds, becoming northeast 5 feet at 7 seconds."
+     "name": "Sunday",
+     "text": "Northeast winds 10 to 15 knots. Seas 2 to 4 feet, occasionally to 5 feet. Wave Detail: Northeast to east 3 feet at 5 seconds. A slight chance of showers."
     },
     {
-     "name": "Friday Night",
-     "text": "Northeast winds 15 to 20 knots, decreasing to near 15 knots. Seas 4 to 5 feet, occasionally to 6 feet."
+     "name": "Sunday Night",
+     "text": "Northeast winds near 15 knots. Seas 2 to 4 feet, occasionally to 5 feet. A slight chance of showers."
     },
     {
-     "name": "Saturday",
-     "text": "Northeast winds 10 to 15 knots. Seas 3 to 4 feet, occasionally to 5 feet."
+     "name": "Monday",
+     "text": "Northeast to east winds 10 to 15 knots, increasing to 15 to 20 knots in the afternoon. Winds highest off of the Upper Keys. Seas 3 to 5 feet, occasionally to 6 feet. A slight chance of showers."
     },
     {
-     "name": "Saturday Night",
-     "text": "Northeast to east winds 10 to 15 knots. Seas 3 to 4 feet, occasionally to 5 feet."
+     "name": "Monday Night",
+     "text": "Northeast to east winds 15 to 20 knots, increasing to near 20 knots. Seas building to 5 to 7 feet, occasionally to 9 feet. A chance of showers with a slight chance of thunderstorms."
     }
    ]
   }
  ],
  "water_temp": {
-  "f": 63.5,
-  "time": "Dec 31, 6:42 AM",
+  "f": 65.1,
+  "time": "Jan 2, 5:54 AM",
   "station": "Vaca Key, Florida Bay (8723970)"
  },
  "errors": []
